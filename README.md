@@ -9,11 +9,11 @@ I sell, and I'm learning to build the tools I wish I had. Right now I'm looking 
 
 ## What I'm working on
 
-### 🧭 [Job Pilot](https://github.com/karolhoffman/JobPilot) · [live demo](https://jobpilot-zeta-six.vercel.app)
+### 🧭 Job Pilot · [live demo](https://jobpilot-zeta-six.vercel.app)
 
 A personal hobby project I built for my own job search: one panel that collects fresh sales job offers from four Polish job boards, with a map of Poland, filters, notes and one-click CV tailoring for ATS.
 
-[![Job Pilot](https://raw.githubusercontent.com/karolhoffman/JobPilot/main/docs/hero.jpg)](https://jobpilot-zeta-six.vercel.app)
+[![Job Pilot](https://jobpilot-zeta-six.vercel.app/docs/hero.jpg)](https://jobpilot-zeta-six.vercel.app)
 
 **Under the hood:** Python serverless functions on Vercel, an incremental background crawler with rate-limit handling, Vercel Blob storage, a daily cron job, and a vanilla JS frontend with dark and light themes.
 
