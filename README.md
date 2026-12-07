@@ -29,4 +29,6 @@ I built it together with [Claude](https://claude.ai) as an AI pair programmer: I
 
 ## Let's talk
 
-I'm open to sales roles at tech companies. The quickest way to reach me is a message on GitHub or LinkedIn.
+I'm open to sales roles at tech companies. The quickest way to reach me is a message on [LinkedIn](https://www.linkedin.com/in/karol-hoffman-4a6a292ba/).
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Karol_Hoffman-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karol-hoffman-4a6a292ba/)
