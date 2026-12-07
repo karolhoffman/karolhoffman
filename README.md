@@ -15,7 +15,7 @@ A job search is a sales process: a pipeline of opportunities, each with a status
 
 ![Job Pilot: list of offers](images/offers.jpg)
 
-*The screenshots above are a preview of the project (English interface, sample data). The working application is in Polish and runs on real, current offers.*
+*The screenshots above are a preview of the project (English interface, sample data). The working application runs on real, current offers and has a Polish and an English interface.*
 
 ### What it does
 
