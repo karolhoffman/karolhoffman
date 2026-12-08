@@ -3,19 +3,23 @@
 **Sales professional with 7 years of experience, moving into tech.**
 I sell, and I build small tools that make my own sales work easier. Right now I'm looking for a sales role (junior and mid level) at a technology company, for example as a Business Development Representative (BDR) or Sales Development Representative (SDR).
 
-*Cześć, jestem Karol. Od 7 lat pracuję w sprzedaży i wchodzę w branżę IT/tech. Poniżej opis projektu, który wymyśliłem, zaprojektowałem i z którego korzystam na co dzień.*
+*Cześć, jestem Karol. Od 7 lat pracuję w sprzedaży i wchodzę w branżę IT/tech. Poniżej opis projektu, który wymyśliłem, zaprojektowałem i z którego korzystam w czasie szukania pracy.*
 
 ---
 
-## Job Pilot: a job-search tool I designed and use every day
+## Job Pilot: a job-search tool I designed and use while I look for my next role
 
-A job search is a sales process: a pipeline of opportunities, each with a status, a decision-maker and a next step. I was tired of checking four job boards by hand, so I designed one working panel for it. **It is live, it refreshes itself every day, and I still use it as my main tool for finding and tracking sales roles in tech.**
+A job search is a sales process: a pipeline of opportunities, each with a status, a decision-maker and a next step. I was tired of checking four job boards by hand, so I designed one working panel for it. **It is live, it refreshes itself every day, and during the period I am between jobs it is the main tool I use to find and track sales roles in tech.**
 
 ![Job Pilot: overview with map of Poland](images/hero.jpg)
 
 ![Job Pilot: list of offers](images/offers.jpg)
 
 *The screenshots above are a preview of the project (English interface, sample data). The working application runs on real, current offers and has a Polish and an English interface.*
+
+### The idea behind it
+
+Finding the right offer eats time: minutes every time I open a job board, and hours over a week spent scrolling through listings that were never relevant. The idea behind Job Pilot is to stop paying that price. Everything is in one place, already narrowed to my industry (IT, AI, SaaS) and to the roles I am looking for, so I open one page, see only what matters and act on it. The hours I save go into things that actually move me forward: reaching the right people, tailoring my applications and learning, including my university studies. It is the same logic I apply in sales: remove the manual, repetitive work so that time goes to the activities that produce results.
 
 ### The idea and the design are mine
 
@@ -47,7 +51,7 @@ Job Pilot is a personal tool, built for my own needs as a hobby project. It read
 
 **The application is not public.** Its address is protected and not linked anywhere. It is a tool for one user, me.
 
-**Only the screenshots are public.** They are there as a preview of a project I designed and keep using.
+**Only the screenshots are public.** They are there as a preview of a project I designed and use.
 
 "Job Pilot" is simply the working name of this project. It is not a commercial product or a service.
 
@@ -55,7 +59,7 @@ I'm happy to show it live and walk through the design decisions and architecture
 
 ### Tools for sales work, built as a hobby
 
-Building tools like this is my hobby, and they directly make sales work easier: finding and prioritising the right companies, researching decision-makers and keeping a pipeline organised. I can put the same approach to work every day as a **Business Development Representative (BDR)** or **Sales Development Representative (SDR)**. Job Pilot is the first of several projects, and each one teaches me something new about data, automation and shipping working software.
+Building tools like this is my hobby, and they directly make sales work easier: finding and prioritising the right companies, researching decision-makers and keeping a pipeline organised. I can put the same approach to work in my daily job as a **Business Development Representative (BDR)** or **Sales Development Representative (SDR)**. Job Pilot is the first of several projects, and each one teaches me something new about data, automation and shipping working software.
 
 ---
 
@@ -64,6 +68,8 @@ Building tools like this is my hobby, and they directly make sales work easier: 
 **7 years in sales:** prospecting, discovery, negotiation and closing.
 
 **Product thinking:** I start from a real problem (finding fresh offers fast), design the solution myself and measure whether the result is better.
+
+**Time efficiency:** I spot repetitive work and automate it, so my time goes to conversations and results instead of manual searching.
 
 **Working with AI tools** to turn my own ideas into shipped, deployed software.
 
@@ -80,11 +86,15 @@ I'm open to sales roles at tech companies. The quickest way to reach me is a mes
 **Sprzedawca z 7-letnim doświadczeniem, wchodzący w branżę tech.**
 Sprzedaję i buduję małe narzędzia, które ułatwiają mi pracę w sprzedaży. Obecnie szukam roli sprzedażowej (junior i mid) w firmie technologicznej, na przykład jako Business Development Representative (BDR) lub Sales Development Representative (SDR).
 
-### Job Pilot: narzędzie do szukania pracy, które zaprojektowałem i używam codziennie
+### Job Pilot: narzędzie do szukania pracy, które zaprojektowałem i używam w czasie szukania kolejnej roli
 
-Szukanie pracy to proces sprzedażowy: lejek szans, z których każda ma status, decydenta i kolejny krok. Miałem dość ręcznego przeglądania czterech portali z ofertami, więc zaprojektowałem jeden działający panel. **Działa na żywo, odświeża się sam każdego dnia i nadal jest moim głównym narzędziem do znajdowania i śledzenia ofert sprzedażowych w branży tech.**
+Szukanie pracy to proces sprzedażowy: lejek szans, z których każda ma status, decydenta i kolejny krok. Miałem dość ręcznego przeglądania czterech portali z ofertami, więc zaprojektowałem jeden działający panel. **Działa na żywo, odświeża się sam każdego dnia i w okresie, w którym jestem bez pracy, jest moim głównym narzędziem do znajdowania i śledzenia ofert sprzedażowych w branży tech.**
 
 *Zrzuty ekranu na górze strony to podgląd projektu (angielski interfejs, przykładowe dane). Działająca aplikacja pracuje na prawdziwych, aktualnych ofertach i ma interfejs polski oraz angielski.*
+
+#### Zamysł aplikacji
+
+Znalezienie odpowiedniej oferty pochłania czas: minuty przy każdym wejściu na portal z ogłoszeniami i godziny w skali tygodnia, spędzone na przeglądaniu ofert, które nigdy nie były trafne. Zamysłem Job Pilota jest to, żeby przestać płacić tę cenę. Wszystko jest w jednym miejscu, od razu zawężone do mojej branży (IT, AI, SaaS) i do stanowisk, których szukam, więc otwieram jedną stronę, widzę tylko to, co ważne, i od razu działam. Zaoszczędzone godziny przeznaczam na rzeczy, które naprawdę popychają mnie do przodu: docieranie do właściwych osób, dopasowywanie aplikacji i naukę, w tym studia. To ta sama logika, którą stosuję w sprzedaży: usuwam ręczną, powtarzalną pracę, żeby czas szedł na działania, które dają wyniki.
 
 #### Pomysł i projekt są moje
 
@@ -116,7 +126,7 @@ Job Pilot to osobiste narzędzie, zbudowane na moje potrzeby jako projekt hobbys
 
 **Aplikacja nie jest publiczna.** Jej adres jest zabezpieczony i nigdzie niepodlinkowany. To narzędzie dla jednego użytkownika, czyli mnie.
 
-**Publiczne są tylko zrzuty ekranu.** Służą jako podgląd projektu, który zaprojektowałem i nadal używam.
+**Publiczne są tylko zrzuty ekranu.** Służą jako podgląd projektu, który zaprojektowałem i używam.
 
 "Job Pilot" to po prostu robocza nazwa tego projektu. To nie jest produkt komercyjny ani usługa.
 
@@ -124,13 +134,15 @@ Chętnie pokażę go na żywo i omówię decyzje projektowe oraz architekturę p
 
 #### Narzędzia do pracy w sprzedaży, budowane hobbystycznie
 
-Budowanie takich narzędzi to moje hobby i bezpośrednio ułatwiają one pracę w sprzedaży: znajdowanie i priorytetyzowanie właściwych firm, badanie decydentów i utrzymywanie porządku w lejku. To samo podejście mogę wykorzystywać na co dzień jako **Business Development Representative (BDR)** lub **Sales Development Representative (SDR)**. Job Pilot to pierwszy z kilku projektów, a każdy z nich uczy mnie czegoś nowego o danych, automatyzacji i dostarczaniu działającego oprogramowania.
+Budowanie takich narzędzi to moje hobby i bezpośrednio ułatwiają one pracę w sprzedaży: znajdowanie i priorytetyzowanie właściwych firm, badanie decydentów i utrzymywanie porządku w lejku. To samo podejście mogę wykorzystywać w codziennej pracy jako **Business Development Representative (BDR)** lub **Sales Development Representative (SDR)**. Job Pilot to pierwszy z kilku projektów, a każdy z nich uczy mnie czegoś nowego o danych, automatyzacji i dostarczaniu działającego oprogramowania.
 
 ### Co wnoszę
 
 **7 lat w sprzedaży:** poszukiwanie klientów, rozpoznanie potrzeb, negocjacje i domykanie.
 
 **Myślenie produktowe:** zaczynam od prawdziwego problemu (szybkie znajdowanie świeżych ofert), sam projektuję rozwiązanie i sprawdzam, czy wynik jest lepszy.
+
+**Efektywność czasu:** wychwytuję powtarzalną pracę i ją automatyzuję, dzięki czemu mój czas idzie na rozmowy i wyniki, a nie na ręczne szukanie.
 
 **Praca z narzędziami AI**, by zamieniać własne pomysły w działające, wdrożone oprogramowanie.
 
