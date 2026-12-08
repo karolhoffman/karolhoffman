@@ -19,7 +19,7 @@ A job search is a sales process: a pipeline of opportunities, each with a status
 
 ### The idea and the design are mine
 
-The product idea, the way the application works and everything you see in it come from me: what each screen shows, how offers are filtered and ranked, the look and feel (dark and light themes, the dotted map of Poland, the layout), and the small details such as one-click research links under every offer. I specified every feature, reviewed every version and sent it back until it was right. [Claude](https://claude.ai) worked purely as my programmer, turning those decisions into code. I tested the result on real job boards and directed every fix.
+The product idea, the way the application works and everything you see in it come from me: what each screen shows, how offers are filtered and ranked, the look and feel (dark and light themes, the dotted map of Poland, the layout), and the small details such as one-click research links under every offer. I specified every feature, reviewed every version and sent it back until it was right. Claude worked purely as my programmer, turning those decisions into code. I tested the result on real job boards and directed every fix.
 
 ### What it does
 
@@ -55,7 +55,7 @@ I'm happy to show it live and walk through the design decisions and architecture
 
 ### Tools for sales work, built as a hobby
 
-Building tools like this is my hobby, and they directly make sales work easier: finding and prioritising the right companies, researching decision-makers and keeping a pipeline organised. I can put the same approach to work every day as a **Business Development Manager (BDM)**, **Sales Development Representative (SDR)** or **Business Development Representative (BDR)**. Job Pilot is the first of several projects, and each one teaches me something new about data, automation and shipping working software.
+Building tools like this is my hobby, and they directly make sales work easier: finding and prioritising the right companies, researching decision-makers and keeping a pipeline organised. I can put the same approach to work every day as a **Business Development Representative (BDR)** or **Sales Development Representative (SDR)**. Job Pilot is the first of several projects, and each one teaches me something new about data, automation and shipping working software.
 
 ---
 
@@ -83,4 +83,4 @@ Pomysł, wygląd i sposób działania aplikacji to moja inwencja twórcza: ja de
 
 **Dlaczego jej nie udostępniam:** to projekt hobbystyczny, stworzony na moje prywatne potrzeby, a korzysta z ogłoszeń z cudzych portali, więc nie chcę publikować narzędzia, które masowo pobiera ich dane. Repozytorium jest prywatne, adres aplikacji jest zabezpieczony i nigdzie niepodlinkowany, a publiczne są tylko zrzuty ekranu jako podgląd. "Job Pilot" to robocza nazwa projektu, a nie produkt komercyjny.
 
-Hobbystycznie buduję narzędzia, które ułatwiają pracę w sprzedaży, i chętnie wykorzystam takie podejście na co dzień jako Business Development Manager, Sales Development Representative lub Business Development Representative. To pierwszy z kilku projektów, które zamierzam zrobić. Chętnie pokażę go na żywo podczas rozmowy.
+Hobbystycznie buduję narzędzia, które ułatwiają pracę w sprzedaży, i chętnie wykorzystam takie podejście na co dzień jako Business Development Representative lub Sales Development Representative. To pierwszy z kilku projektów, które zamierzam zrobić. Chętnie pokażę go na żywo podczas rozmowy.
