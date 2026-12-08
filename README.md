@@ -98,7 +98,7 @@ Znalezienie odpowiedniej oferty pochłania czas: minuty przy każdym wejściu na
 
 #### Pomysł i projekt są moje
 
-Pomysł na produkt, sposób działania aplikacji i wszystko, co w niej widać, pochodzi ode mnie: co pokazuje każdy ekran, jak oferty są filtrowane i układane, wygląd i charakter (jasny i ciemny motyw, kropkowana mapa Polski, układ strony) oraz drobne szczegóły, takie jak linki do researchu jednym kliknięciem pod każdą ofertą. Określiłem każdą funkcję, sprawdzałem każdą wersję i odsyłałem ją do poprawy, aż była taka, jak trzeba. [Claude](https://claude.ai) pracował wyłącznie jako mój programista, zamieniając te decyzje w kod. Wynik testowałem na prawdziwych portalach z ofertami i kierowałem każdą poprawką.
+Pomysł na produkt, sposób działania aplikacji i wszystko, co w niej widać, pochodzi ode mnie: co pokazuje każdy ekran, jak oferty są filtrowane i układane, wygląd i charakter (jasny i ciemny motyw, kropkowana mapa Polski, układ strony) oraz drobne szczegóły, takie jak linki do researchu jednym kliknięciem pod każdą ofertą. Określiłem każdą funkcję, sprawdzałem każdą wersję i odsyłałem ją do poprawy, aż była taka, jak trzeba. Claude pracował wyłącznie jako mój programista, zamieniając te decyzje w kod. Wynik testowałem na prawdziwych portalach z ofertami i kierowałem każdą poprawką.
 
 #### Co robi
 
