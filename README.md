@@ -1,7 +1,7 @@
 # Hi, I'm Karol 👋
 
 **Sales professional with 7 years of experience, moving into tech.**
-I sell, and I build small tools that make my own sales work easier. Right now I'm looking for a sales role (junior and mid level) at a technology company, for example as a Business Development Representative, Sales Development Representative or Business Development Manager.
+I sell, and I build small tools that make my own sales work easier. Right now I'm looking for a sales role (junior and mid level) at a technology company, for example as a Business Development Representative, Sales Development Representative.
 
 *Cześć, jestem Karol. Od 7 lat pracuję w sprzedaży i wchodzę w branżę IT/tech. Poniżej opis projektu, który wymyśliłem, zaprojektowałem i z którego korzystam na co dzień.*
 
