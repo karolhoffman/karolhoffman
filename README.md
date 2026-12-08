@@ -77,10 +77,63 @@ I'm open to sales roles at tech companies. The quickest way to reach me is a mes
 
 ## Po polsku
 
-**Job Pilot** to narzędzie do szukania pracy, które sam wymyśliłem, zaprojektowałem i z którego korzystam codziennie. Zbiera w jednym panelu oferty sprzedażowe z czterech portali (Rocket Jobs, Just Join IT, No Fluff Jobs, OLX), pokazuje tylko świeże ogłoszenia z ostatnich 30 dni z branży IT i tech, nanosi je na mapę Polski i pozwala prowadzić status i notatkę przy każdej ofercie. Pod każdą ofertą są skróty do wyszukania firmy w sieci (LinkedIn, rekruterzy, szefowie sprzedaży, wiadomości), a przycisk "Dopasuj CV" służy wyłącznie temu, by moje zgłoszenie było jak najlepiej widoczne w systemach ATS.
+**Sprzedawca z 7-letnim doświadczeniem, wchodzący w branżę tech.**
+Sprzedaję i buduję małe narzędzia, które ułatwiają mi pracę w sprzedaży. Obecnie szukam roli sprzedażowej (junior i mid) w firmie technologicznej, na przykład jako Business Development Representative, Sales Development Representative lub Business Development Manager.
 
-Pomysł, wygląd i sposób działania aplikacji to moja inwencja twórcza: ja decyduję, co ma robić i jak wyglądać, sprawdzam każdą wersję i kieruję poprawkami. Claude pracuje wyłącznie jako programista, który zamienia te decyzje w kod. Aplikacja działa i nadal z niej korzystam.
+### Job Pilot: narzędzie do szukania pracy, które zaprojektowałem i używam codziennie
 
-**Dlaczego jej nie udostępniam:** to projekt hobbystyczny, stworzony na moje prywatne potrzeby, a korzysta z ogłoszeń z cudzych portali, więc nie chcę publikować narzędzia, które masowo pobiera ich dane. Repozytorium jest prywatne, adres aplikacji jest zabezpieczony i nigdzie niepodlinkowany, a publiczne są tylko zrzuty ekranu jako podgląd. "Job Pilot" to robocza nazwa projektu, a nie produkt komercyjny.
+Szukanie pracy to proces sprzedażowy: lejek szans, z których każda ma status, decydenta i kolejny krok. Miałem dość ręcznego przeglądania czterech portali z ofertami, więc zaprojektowałem jeden działający panel. **Działa na żywo, odświeża się sam każdego dnia i nadal jest moim głównym narzędziem do znajdowania i śledzenia ofert sprzedażowych w branży tech.**
 
-Hobbystycznie buduję narzędzia, które ułatwiają pracę w sprzedaży, i chętnie wykorzystam takie podejście na co dzień jako Business Development Representative lub Sales Development Representative. To pierwszy z kilku projektów, które zamierzam zrobić. Chętnie pokażę go na żywo podczas rozmowy.
+*Zrzuty ekranu na górze strony to podgląd projektu (angielski interfejs, przykładowe dane). Działająca aplikacja pracuje na prawdziwych, aktualnych ofertach i ma interfejs polski oraz angielski.*
+
+#### Pomysł i projekt są moje
+
+Pomysł na produkt, sposób działania aplikacji i wszystko, co w niej widać, pochodzi ode mnie: co pokazuje każdy ekran, jak oferty są filtrowane i układane, wygląd i charakter (jasny i ciemny motyw, kropkowana mapa Polski, układ strony) oraz drobne szczegóły, takie jak linki do researchu jednym kliknięciem pod każdą ofertą. Określiłem każdą funkcję, sprawdzałem każdą wersję i odsyłałem ją do poprawy, aż była taka, jak trzeba. [Claude](https://claude.ai) pracował wyłącznie jako mój programista, zamieniając te decyzje w kod. Wynik testowałem na prawdziwych portalach z ofertami i kierowałem każdą poprawką.
+
+#### Co robi
+
+**Jedna lista zamiast czterech kart.** Zbiera oferty sprzedażowe z Rocket Jobs, Just Join IT, No Fluff Jobs i OLX, łączy duplikaty i zostawia tylko oferty z ostatnich 30 dni, więc nic przeterminowanego do mnie nie trafia.
+
+**Skupienie na tech.** Filtr zostawia tylko oferty związane z IT, AI, SaaS i podobnymi technologiami, czyli firmami, w których naprawdę chcę pracować. Filtry branży, miasta, trybu pracy i źródła oraz sortowanie od najnowszych do najstarszych zawężają wybór jeszcze bardziej.
+
+**Mapa Polski.** Każda oferta jest naniesiona na kropkowaną mapę kraju. Najechanie na miasto pokazuje, ile ma ofert, a kliknięcie filtruje listę do tego miasta.
+
+**Myślenie lejkiem.** Każda oferta dostaje status (do przejrzenia, sprawdzić, pasuje, odrzucone) i prywatną notatkę, dzięki czemu zawsze wiem, jaki jest następny krok.
+
+**Skróty do researchu.** Pod każdą ofertą są wyszukiwania jednym kliknięciem: strona firmy na LinkedIn, rekruterzy, szefowie sprzedaży i najnowsze wiadomości. W ten sposób znajduję właściwą osobę do kontaktu, zamiast wysyłać zgłoszenie w próżnię.
+
+**Wsparcie aplikowania.** Eksport do Excela jednym kliknięciem oraz przycisk "Dopasuj CV", który przekazuje ogłoszenie do Claude, gdzie jest moje CV (sam panel go nie widzi). Jego jedynym celem jest to, by moje zgłoszenie było jak najlepiej widoczne, gdy firma przesiewa kandydatów systemem ATS (applicant tracking system).
+
+#### Pod maską
+
+Funkcje serverless w Pythonie na Vercel, przyrostowy crawler działający w tle, który respektuje limity zapytań portali (wspólne czasy oczekiwania, adaptacyjne tempo, wznawialne przebiegi), wyniki zapisywane w Vercel Blob, codzienne zaplanowane odświeżanie oraz frontend w czystym JavaScripcie z ciemnym i jasnym motywem. Budowanie i uruchamianie go nauczyło mnie w praktyce, jak działają scraping, cache'owanie, limity serverless i wdrożenia.
+
+#### Dlaczego jest prywatny
+
+Job Pilot to osobiste narzędzie, zbudowane na moje potrzeby jako projekt hobbystyczny. Czyta publicznie widoczne ogłoszenia z zewnętrznych portali z ofertami pracy, a opublikowanie aplikacji lub jej kodu oznaczałoby wypuszczenie narzędzia, które masowo zbiera ich dane. Nie uważam tego za uczciwe wobec tych platform i nigdy nie było to celem tego projektu. Dlatego:
+
+**Repozytorium jest prywatne.** Nie publikuję żadnego kodu źródłowego.
+
+**Aplikacja nie jest publiczna.** Jej adres jest zabezpieczony i nigdzie niepodlinkowany. To narzędzie dla jednego użytkownika, czyli mnie.
+
+**Publiczne są tylko zrzuty ekranu.** Służą jako podgląd projektu, który zaprojektowałem i nadal używam.
+
+"Job Pilot" to po prostu robocza nazwa tego projektu. To nie jest produkt komercyjny ani usługa.
+
+Chętnie pokażę go na żywo i omówię decyzje projektowe oraz architekturę podczas rozmowy.
+
+#### Narzędzia do pracy w sprzedaży, budowane hobbystycznie
+
+Budowanie takich narzędzi to moje hobby i bezpośrednio ułatwiają one pracę w sprzedaży: znajdowanie i priorytetyzowanie właściwych firm, badanie decydentów i utrzymywanie porządku w lejku. To samo podejście mogę wykorzystywać na co dzień jako **Business Development Manager (BDM)**, **Sales Development Representative (SDR)** lub **Business Development Representative (BDR)**. Job Pilot to pierwszy z kilku projektów, a każdy z nich uczy mnie czegoś nowego o danych, automatyzacji i dostarczaniu działającego oprogramowania.
+
+### Co wnoszę
+
+**7 lat w sprzedaży:** poszukiwanie klientów, rozpoznanie potrzeb, negocjacje i domykanie.
+
+**Myślenie produktowe:** zaczynam od prawdziwego problemu (szybkie znajdowanie świeżych ofert), sam projektuję rozwiązanie i sprawdzam, czy wynik jest lepszy.
+
+**Praca z narzędziami AI**, by zamieniać własne pomysły w działające, wdrożone oprogramowanie.
+
+### Porozmawiajmy
+
+Jestem otwarty na role sprzedażowe w firmach technologicznych. Najszybciej skontaktujesz się ze mną wiadomością na [LinkedIn](https://www.linkedin.com/in/karol-hoffman-4a6a292ba/).
