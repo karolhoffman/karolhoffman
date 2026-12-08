@@ -1,7 +1,7 @@
 # Hi, I'm Karol 👋
 
 **Sales professional with 7 years of experience, moving into tech.**
-I sell, and I build small tools that make my own sales work easier. Right now I'm looking for a sales role (junior and mid level) at a technology company, for example as a Business Development Representative, Sales Development Representative.
+I sell, and I build small tools that make my own sales work easier. Right now I'm looking for a sales role (junior and mid level) at a technology company, for example as a Business Development Representative (BDR) or Sales Development Representative (SDR).
 
 *Cześć, jestem Karol. Od 7 lat pracuję w sprzedaży i wchodzę w branżę IT/tech. Poniżej opis projektu, który wymyśliłem, zaprojektowałem i z którego korzystam na co dzień.*
 
@@ -78,7 +78,7 @@ I'm open to sales roles at tech companies. The quickest way to reach me is a mes
 ## Po polsku
 
 **Sprzedawca z 7-letnim doświadczeniem, wchodzący w branżę tech.**
-Sprzedaję i buduję małe narzędzia, które ułatwiają mi pracę w sprzedaży. Obecnie szukam roli sprzedażowej (junior i mid) w firmie technologicznej, na przykład jako Business Development Representative, Sales Development Representative lub Business Development Manager.
+Sprzedaję i buduję małe narzędzia, które ułatwiają mi pracę w sprzedaży. Obecnie szukam roli sprzedażowej (junior i mid) w firmie technologicznej, na przykład jako Business Development Representative (BDR) lub Sales Development Representative (SDR).
 
 ### Job Pilot: narzędzie do szukania pracy, które zaprojektowałem i używam codziennie
 
@@ -124,7 +124,7 @@ Chętnie pokażę go na żywo i omówię decyzje projektowe oraz architekturę p
 
 #### Narzędzia do pracy w sprzedaży, budowane hobbystycznie
 
-Budowanie takich narzędzi to moje hobby i bezpośrednio ułatwiają one pracę w sprzedaży: znajdowanie i priorytetyzowanie właściwych firm, badanie decydentów i utrzymywanie porządku w lejku. To samo podejście mogę wykorzystywać na co dzień jako **Business Development Manager (BDM)**, **Sales Development Representative (SDR)** lub **Business Development Representative (BDR)**. Job Pilot to pierwszy z kilku projektów, a każdy z nich uczy mnie czegoś nowego o danych, automatyzacji i dostarczaniu działającego oprogramowania.
+Budowanie takich narzędzi to moje hobby i bezpośrednio ułatwiają one pracę w sprzedaży: znajdowanie i priorytetyzowanie właściwych firm, badanie decydentów i utrzymywanie porządku w lejku. To samo podejście mogę wykorzystywać na co dzień jako **Business Development Representative (BDR)** lub **Sales Development Representative (SDR)**. Job Pilot to pierwszy z kilku projektów, a każdy z nich uczy mnie czegoś nowego o danych, automatyzacji i dostarczaniu działającego oprogramowania.
 
 ### Co wnoszę
 
